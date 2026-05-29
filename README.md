@@ -56,6 +56,6 @@ Instead of bundle-ware card lookup tools or ad-supported counters, Life-Link foc
 
 ## 📄 License & Privacy
 
-* **Privacy Policy:** This app collects **no data** whatsoever. For the App Store or Google Play Store required links, view the official [Privacy Policy](privacy-policy.md) or [HTML Privacy Policy](privacy-policy.html).
+* **Privacy Policy:** This app collects **no data** whatsoever. For the App Store or Google Play Store required links, view the official [[Privacy Policy](https://github.com/ZENN-NZ/Life-Link-TCG-Life-Counter/blob/main/PRIVACY%20POLICY.md)].
 * **License:** Proprietary. All rights reserved.
 
